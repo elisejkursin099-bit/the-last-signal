@@ -97,11 +97,14 @@ Everything was recorded, but nothing was broadcast.</div>
   form.addEventListener('submit', function (event) {
     event.preventDefault();
     const value = input.value.trim().toUpperCase();
-    if (value === 'MORSE') {
-      feedback.textContent = 'ENTRY ACCEPTED. ARCHIVE UNLOCKED.';
-      feedback.className = 'good';
-      success.style.display = 'block';
-      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (value === '0909') {
+      feedback.textContent = 'SIGNAL RESTORED. THE FINAL TRANSMISSION BEGINS.';
+feedback.className = 'good';
+success.style.display = 'block';
+
+setTimeout(function () {
+  window.location.href = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ';
+}, 2500);
     } else {
       feedback.textContent = 'ACCESS DENIED. THE LOG HAS NOT BEEN READ CORRECTLY.';
       feedback.className = 'bad';
